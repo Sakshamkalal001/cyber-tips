@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Safety Tips</title>
+
+  <!-- ===== CSS: website ka design yahan hai ===== -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f6f5;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0e6f6b;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    section {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+    }
+
+    input {
+      padding: 10px;
+      font-size: 16px;
+      width: 70%;
+    }
+
+    button {
+      padding: 10px 16px;
+      font-size: 16px;
+      background-color: #0e6f6b;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #result {
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #ddd;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HTML: website ka content yahan hai ===== -->
+  <header>
+    <h1>Cyber Safety Tips</h1>
+    <p>Internet pe safe rehne ka simple guide</p>
+  </header>
+
+  <section>
+    <h2>3 important tips</h2>
+
+    <div class="card">
+      <h3>1. Strong password rakho</h3>
+      <p>Kam se kam 8 characters rakho, aur letters, numbers aur symbols mix karo.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. OTP kisi ko mat batao</h3>
+      <p>Bank ya company kabhi OTP nahi maangti. Jo maange, wo fraud hai.</p>
+    </div>
+
+    <div class="card">
+      <h3>3. Unknown links pe click mat karo</h3>
+      <p>Fake messages aur emails se bacho. Link click karne se pehle sochlo.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Apna password check karo</h2>
+    <div class="card">
+      <input type="text" id="password" placeholder="Password yahan likho">
+      <button onclick="checkPassword()">Check</button>
+      <p id="result"></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Fraud ho jaye to?</h2>
+    <div class="card">
+      <p>Turant <b>1930</b> pe call karo (National Cyber Crime Helpline).</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made by Saksham Kalal | iMCA-B, JG University</p>
+  </footer>
+
+  <!-- ===== JavaScript: button dabane pe kya hoga, yahan likha hai ===== -->
+  <script>
+    function checkPassword() {
+      // input box se password lo
+      var password = document.getElementById("password").value;
+      var result = document.getElementById("result");
+
+      // length ke hisaab se result dikhao
+      if (password.length == 0) {
+        result.innerHTML = "Pehle password likho!";
+        result.style.color = "black";
+      } else if (password.length < 6) {
+        result.innerHTML = "Weak password";
+        result.style.color = "red";
+      } else if (password.length < 10) {
+        result.innerHTML = "Medium password";
+        result.style.color = "orange";
+      } else {
+        result.innerHTML = "Strong password";
+        result.style.color = "green";
+      }
+    }
+  </script>
+
+</body>
+</html>
