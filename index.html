@@ -4,62 +4,126 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cyber Safety Tips</title>
-
-  <!-- ===== CSS: website ka design yahan hai ===== -->
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: Arial, sans-serif;
       margin: 0;
       background-color: #f2f6f5;
       color: #222;
-      line-height: 1.6;
+      line-height: 1.7;
     }
 
-    header {
+    nav {
+      background-color: #0a4f4c;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
       background-color: #0e6f6b;
       color: white;
       text-align: center;
-      padding: 40px 20px;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      margin: 0 0 15px 0;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: 0 auto;
     }
 
     section {
-      max-width: 700px;
-      margin: 30px auto;
-      padding: 0 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px 20px 20px;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 35px auto;
+      color: #555;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
     }
 
     .card {
       background-color: white;
       border-radius: 10px;
-      padding: 15px 20px;
-      margin-bottom: 15px;
+      padding: 20px 24px;
       border: 1px solid #ccc;
     }
 
-    input {
-      padding: 10px;
-      font-size: 16px;
-      width: 70%;
+    .card h3 {
+      margin-top: 0;
+      color: #0e6f6b;
     }
 
-    button {
-      padding: 10px 16px;
-      font-size: 16px;
-      background-color: #0e6f6b;
+    .do {
+      border-top: 5px solid green;
+    }
+
+    .dont {
+      border-top: 5px solid red;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+
+    .help {
+      background-color: #0a4f4c;
       color: white;
-      border: none;
-      border-radius: 6px;
-      cursor: pointer;
+      text-align: center;
+      border-radius: 10px;
+      padding: 30px 20px;
     }
 
-    #result {
+    .help .number {
+      font-size: 56px;
       font-weight: bold;
-      margin-top: 12px;
+      margin: 0;
     }
 
     footer {
       text-align: center;
-      padding: 20px;
+      padding: 25px;
+      margin-top: 60px;
       background-color: #ddd;
     }
   </style>
@@ -67,74 +131,119 @@
 
 <body>
 
-  <!-- ===== HTML: website ka content yahan hai ===== -->
-  <header>
+  <nav>
+    <a href="#tips">Tips</a>
+    <a href="#threats">Threats</a>
+    <a href="#dos">Do's and Don'ts</a>
+    <a href="#help">Get Help</a>
+  </nav>
+
+  <div class="hero">
     <h1>Cyber Safety Tips</h1>
-    <p>Internet pe safe rehne ka simple guide</p>
-  </header>
+    <p>A simple guide to staying safe on the internet, made for students and everyday users.</p>
+  </div>
 
   <section>
-    <h2>3 important tips</h2>
+    <h2>Why Cyber Safety Matters</h2>
+    <p class="intro">
+      We use the internet every day for studies, banking, shopping and social media.
+      Hackers and fraudsters try to steal our passwords, money and personal information.
+      A few simple habits can protect you from most of these attacks.
+    </p>
+  </section>
 
-    <div class="card">
-      <h3>1. Strong password rakho</h3>
-      <p>Kam se kam 8 characters rakho, aur letters, numbers aur symbols mix karo.</p>
-    </div>
-
-    <div class="card">
-      <h3>2. OTP kisi ko mat batao</h3>
-      <p>Bank ya company kabhi OTP nahi maangti. Jo maange, wo fraud hai.</p>
-    </div>
-
-    <div class="card">
-      <h3>3. Unknown links pe click mat karo</h3>
-      <p>Fake messages aur emails se bacho. Link click karne se pehle sochlo.</p>
+  <section id="tips">
+    <h2>6 Important Tips</h2>
+    <p class="intro">Follow these habits every day to stay protected.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Use strong passwords</h3>
+        <p>Use at least 8 characters with uppercase and lowercase letters, numbers and symbols.</p>
+      </div>
+      <div class="card">
+        <h3>2. Never share your OTP</h3>
+        <p>No bank or company will ask for your OTP. Anyone who asks for it is a fraudster.</p>
+      </div>
+      <div class="card">
+        <h3>3. Think before you click</h3>
+        <p>Do not click on links in unknown emails, messages or ads. Check the sender first.</p>
+      </div>
+      <div class="card">
+        <h3>4. Turn on two-step login</h3>
+        <p>Two-step verification adds a second lock to your accounts, even if your password leaks.</p>
+      </div>
+      <div class="card">
+        <h3>5. Update your devices</h3>
+        <p>Install updates for your phone, laptop and apps. Updates fix security holes.</p>
+      </div>
+      <div class="card">
+        <h3>6. Be careful on public Wi-Fi</h3>
+        <p>Avoid banking or logging in to important accounts on free public Wi-Fi networks.</p>
+      </div>
     </div>
   </section>
 
-  <section>
-    <h2>Apna password check karo</h2>
-    <div class="card">
-      <input type="text" id="password" placeholder="Password yahan likho">
-      <button onclick="checkPassword()">Check</button>
-      <p id="result"></p>
+  <section id="threats">
+    <h2>Common Online Threats</h2>
+    <p class="intro">Know what you are up against.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Phishing</h3>
+        <p>Fake emails, messages or websites that pretend to be a bank or a company to steal your login details.</p>
+      </div>
+      <div class="card">
+        <h3>Malware</h3>
+        <p>Harmful software that hides in pirated apps, cracked games and unknown email attachments.</p>
+      </div>
+      <div class="card">
+        <h3>Online Scams</h3>
+        <p>Fake job offers, lottery wins and "double your money" schemes that trick you into paying.</p>
+      </div>
+      <div class="card">
+        <h3>Identity Theft</h3>
+        <p>Criminals use your personal details, like your name and ID numbers, to pretend to be you.</p>
+      </div>
     </div>
   </section>
 
-  <section>
-    <h2>Fraud ho jaye to?</h2>
-    <div class="card">
-      <p>Turant <b>1930</b> pe call karo (National Cyber Crime Helpline).</p>
+  <section id="dos">
+    <h2>Do's and Don'ts</h2>
+    <p class="intro">A quick checklist to remember.</p>
+    <div class="grid">
+      <div class="card do">
+        <h3>Do</h3>
+        <ul>
+          <li>Use a different password for each account</li>
+          <li>Log out from shared computers</li>
+          <li>Download apps only from official stores</li>
+          <li>Back up your important files</li>
+        </ul>
+      </div>
+      <div class="card dont">
+        <h3>Don't</h3>
+        <ul>
+          <li>Share passwords or OTPs with anyone</li>
+          <li>Click on unknown links or attachments</li>
+          <li>Post personal details publicly</li>
+          <li>Pay money to get a job or a prize</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2>What To Do If You Are Scammed</h2>
+    <p class="intro">Act quickly. The first hour matters the most.</p>
+    <div class="help">
+      <p class="number">1930</p>
+      <p>National Cyber Crime Helpline (India). Call immediately if you lose money online.</p>
+      <p>You can also report at cybercrime.gov.in</p>
     </div>
   </section>
 
   <footer>
     <p>Made by Saksham Kalal | iMCA-B, JG University</p>
   </footer>
-
-  <!-- ===== JavaScript: button dabane pe kya hoga, yahan likha hai ===== -->
-  <script>
-    function checkPassword() {
-      // input box se password lo
-      var password = document.getElementById("password").value;
-      var result = document.getElementById("result");
-
-      // length ke hisaab se result dikhao
-      if (password.length == 0) {
-        result.innerHTML = "Pehle password likho!";
-        result.style.color = "black";
-      } else if (password.length < 6) {
-        result.innerHTML = "Weak password";
-        result.style.color = "red";
-      } else if (password.length < 10) {
-        result.innerHTML = "Medium password";
-        result.style.color = "orange";
-      } else {
-        result.innerHTML = "Strong password";
-        result.style.color = "green";
-      }
-    }
-  </script>
 
 </body>
 </html>
