@@ -56,6 +56,24 @@
       margin: 0 auto;
     }
 
+    .hero button {
+      margin-top: 25px;
+      padding: 9px 18px;
+      font-size: 15px;
+      font-weight: bold;
+      background-color: white;
+      color: #0e6f6b;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #tip {
+      margin-top: 20px;
+      font-size: 18px;
+      min-height: 30px;
+    }
+
     section {
       max-width: 1000px;
       margin: 0 auto;
@@ -126,6 +144,10 @@
       margin-top: 60px;
       background-color: #ddd;
     }
+
+    footer p {
+      margin: 5px 0;
+    }
   </style>
 </head>
 
@@ -141,6 +163,8 @@
   <div class="hero">
     <h1>Cyber Safety Tips</h1>
     <p>A simple guide to staying safe on the internet, made for students and everyday users.</p>
+    <button onclick="showTip()">Show a Safety Tip</button>
+    <p id="tip"></p>
   </div>
 
   <section>
@@ -243,7 +267,25 @@
 
   <footer>
     <p>Made by Saksham Kalal | iMCA-B, JG University</p>
+    <p id="date"></p>
   </footer>
+
+  <script>
+    function showTip() {
+      var tips = [
+        "Never share your OTP with anyone.",
+        "Use a different password for every account.",
+        "Do not click on links from unknown senders.",
+        "Turn on two-step login for your important accounts.",
+        "Keep your phone and apps updated.",
+        "Avoid banking on public Wi-Fi."
+      ];
+      var number = Math.floor(Math.random() * tips.length);
+      document.getElementById("tip").innerHTML = tips[number];
+    }
+
+    document.getElementById("date").innerHTML = "Today: " + new Date().toDateString();
+  </script>
 
 </body>
 </html>
